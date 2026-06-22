@@ -1,0 +1,11 @@
+# Pinned to the versions this project was built and validated against
+# (Python 3.12, Windows 11). mediapipe 0.10.x ships the Tasks API only, so a
+# face_landmarker.task model file is required (scripts/download_model.sh).
+mediapipe==0.10.35
+opencv-contrib-python==4.13.0.92
+numpy==2.4.4
+pandas==3.0.2
+# transitive but pinned for reproducibility
+protobuf==5.29.6
+flatbuffers==25.12.19
+absl-py==2.4.0

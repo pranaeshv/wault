@@ -1,0 +1,15 @@
+window_id,start,end,label,stage_name,confidence,reason
+0,0.0,10.0,0,alert,0.772,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+1,10.0,20.0,0,alert,0.785,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+2,20.0,30.0,0,alert,0.787,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+3,30.0,40.0,0,alert,0.927,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+4,40.0,50.0,0,alert,0.861,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+5,50.0,60.0,-1,unknown,0.533,face detected in only 53% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+6,60.0,70.0,0,alert,0.84,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+7,70.0,80.0,0,alert,0.945,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+8,80.0,90.0,0,alert,0.93,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+9,90.0,100.0,0,alert,0.918,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+10,100.0,110.0,0,alert,0.922,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+11,110.0,120.0,-1,unknown,0.508,face detected in only 51% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+12,120.0,130.0,0,alert,0.755,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+13,130.0,134.583,0,alert,0.936,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"

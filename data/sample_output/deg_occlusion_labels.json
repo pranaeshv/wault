@@ -1,0 +1,128 @@
+[
+  {
+    "window_id":0,
+    "start":0.0,
+    "end":10.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.948,
+    "reason":"PERCLOS 0.04 in [0.00,0.08) (eyes open ~96% of frames); blink rate 18\/min -> alert"
+  },
+  {
+    "window_id":1,
+    "start":10.0,
+    "end":20.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.947,
+    "reason":"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+  },
+  {
+    "window_id":2,
+    "start":20.0,
+    "end":30.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.946,
+    "reason":"PERCLOS 0.01 in [0.00,0.08) (eyes open ~99% of frames); blink rate 6\/min -> alert"
+  },
+  {
+    "window_id":3,
+    "start":30.0,
+    "end":40.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.932,
+    "reason":"PERCLOS 0.06 in [0.00,0.08) (eyes open ~94% of frames); blink rate 24\/min -> alert"
+  },
+  {
+    "window_id":4,
+    "start":40.0,
+    "end":50.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.042,
+    "reason":"face detected in only 4% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":5,
+    "start":50.0,
+    "end":60.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.0,
+    "reason":"face detected in only 0% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":6,
+    "start":60.0,
+    "end":70.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.0,
+    "reason":"face detected in only 0% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":7,
+    "start":70.0,
+    "end":80.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.0,
+    "reason":"face detected in only 0% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":8,
+    "start":80.0,
+    "end":90.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.0,
+    "reason":"face detected in only 0% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":9,
+    "start":90.0,
+    "end":100.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.575,
+    "reason":"face detected in only 57% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":10,
+    "start":100.0,
+    "end":110.0,
+    "label":4,
+    "stage_name":"microsleep_risk",
+    "confidence":0.941,
+    "reason":"3 sustained eye-closure(s) >=0.5s (max 0.6s) and 1 head nod-off(s) (pitch>=18 deg) with PERCLOS 0.32 -> microsleep risk"
+  },
+  {
+    "window_id":11,
+    "start":110.0,
+    "end":120.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.525,
+    "reason":"face detected in only 52% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":12,
+    "start":120.0,
+    "end":130.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.788,
+    "reason":"PERCLOS 0.04 in [0.00,0.08) (eyes open ~96% of frames); blink rate 12\/min -> alert"
+  },
+  {
+    "window_id":13,
+    "start":130.0,
+    "end":134.583,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.941,
+    "reason":"PERCLOS 0.02 in [0.00,0.08) (eyes open ~98% of frames); blink rate 13\/min -> alert"
+  }
+]

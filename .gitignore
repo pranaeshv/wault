@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Model (download via scripts/download_model.sh — ~3.7 MB, not vendored)
+models/*.task
+
+# Large / regenerable artifacts (degraded clips are rebuilt by src/degrade.py)
+data/sample_input/degraded_*.mp4
+
+# OS
+Thumbs.db
+.DS_Store

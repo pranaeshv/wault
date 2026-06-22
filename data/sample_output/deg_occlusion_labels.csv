@@ -1,0 +1,15 @@
+window_id,start,end,label,stage_name,confidence,reason
+0,0.0,10.0,0,alert,0.948,"PERCLOS 0.04 in [0.00,0.08) (eyes open ~96% of frames); blink rate 18/min -> alert"
+1,10.0,20.0,0,alert,0.947,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+2,20.0,30.0,0,alert,0.946,"PERCLOS 0.01 in [0.00,0.08) (eyes open ~99% of frames); blink rate 6/min -> alert"
+3,30.0,40.0,0,alert,0.932,"PERCLOS 0.06 in [0.00,0.08) (eyes open ~94% of frames); blink rate 24/min -> alert"
+4,40.0,50.0,-1,unknown,0.042,face detected in only 4% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+5,50.0,60.0,-1,unknown,0.0,face detected in only 0% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+6,60.0,70.0,-1,unknown,0.0,face detected in only 0% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+7,70.0,80.0,-1,unknown,0.0,face detected in only 0% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+8,80.0,90.0,-1,unknown,0.0,face detected in only 0% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+9,90.0,100.0,-1,unknown,0.575,face detected in only 57% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+10,100.0,110.0,4,microsleep_risk,0.941,3 sustained eye-closure(s) >=0.5s (max 0.6s) and 1 head nod-off(s) (pitch>=18 deg) with PERCLOS 0.32 -> microsleep risk
+11,110.0,120.0,-1,unknown,0.525,face detected in only 52% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+12,120.0,130.0,0,alert,0.788,"PERCLOS 0.04 in [0.00,0.08) (eyes open ~96% of frames); blink rate 12/min -> alert"
+13,130.0,134.583,0,alert,0.941,"PERCLOS 0.02 in [0.00,0.08) (eyes open ~98% of frames); blink rate 13/min -> alert"

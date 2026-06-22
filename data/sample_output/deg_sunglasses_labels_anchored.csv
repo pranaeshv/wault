@@ -1,0 +1,15 @@
+window_id,start,end,label,stage_name,confidence,reason,anchor_applied
+0,0.0,10.0,0,alert,0.772,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0
+1,10.0,20.0,0,alert,0.785,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0
+2,20.0,30.0,0,alert,0.787,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0
+3,30.0,40.0,0,alert,0.927,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0
+4,40.0,50.0,0,alert,0.861,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0
+5,50.0,60.0,4,microsleep_risk,0.65,ANCHOR override: camera was unknown; PVT=15 at t=80s -> microsleep_risk (driver D1 PERCLOS scale 1.00),1
+6,60.0,70.0,4,microsleep_risk,0.65,"ANCHOR override: CONFLICT with confident camera (camera=alert @0.84, gap>=2); PVT=15 at t=80s -> microsleep_risk (driver D1 PERCLOS scale 1.00)",1
+7,70.0,80.0,4,microsleep_risk,0.65,"ANCHOR override: CONFLICT with confident camera (camera=alert @0.94, gap>=2); PVT=15 at t=80s -> microsleep_risk (driver D1 PERCLOS scale 1.00)",1
+8,80.0,90.0,4,microsleep_risk,0.65,"ANCHOR override: CONFLICT with confident camera (camera=alert @0.93, gap>=2); PVT=15 at t=80s -> microsleep_risk (driver D1 PERCLOS scale 1.00)",1
+9,90.0,100.0,4,microsleep_risk,0.65,"ANCHOR override: CONFLICT with confident camera (camera=alert @0.92, gap>=2); PVT=15 at t=80s -> microsleep_risk (driver D1 PERCLOS scale 1.00)",1
+10,100.0,110.0,4,microsleep_risk,0.65,"ANCHOR override: CONFLICT with confident camera (camera=alert @0.92, gap>=2); PVT=15 at t=80s -> microsleep_risk (driver D1 PERCLOS scale 1.00)",1
+11,110.0,120.0,-1,unknown,0.508,face detected in only 51% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown,0
+12,120.0,130.0,0,alert,0.755,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0
+13,130.0,134.583,0,alert,0.936,"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert",0

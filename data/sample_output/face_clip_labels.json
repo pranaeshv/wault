@@ -1,0 +1,128 @@
+[
+  {
+    "window_id":0,
+    "start":0.0,
+    "end":10.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.948,
+    "reason":"PERCLOS 0.03 in [0.00,0.08) (eyes open ~97% of frames); blink rate 12\/min -> alert"
+  },
+  {
+    "window_id":1,
+    "start":10.0,
+    "end":20.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.948,
+    "reason":"PERCLOS 0.00 in [0.00,0.08) (eyes open ~100% of frames) -> alert"
+  },
+  {
+    "window_id":2,
+    "start":20.0,
+    "end":30.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.946,
+    "reason":"PERCLOS 0.01 in [0.00,0.08) (eyes open ~99% of frames); blink rate 6\/min -> alert"
+  },
+  {
+    "window_id":3,
+    "start":30.0,
+    "end":40.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.933,
+    "reason":"PERCLOS 0.04 in [0.00,0.08) (eyes open ~96% of frames); blink rate 18\/min -> alert"
+  },
+  {
+    "window_id":4,
+    "start":40.0,
+    "end":50.0,
+    "label":1,
+    "stage_name":"mild_drowsy",
+    "confidence":0.752,
+    "reason":"PERCLOS 0.10 in [0.08,0.15) (eyes open ~90% of frames); blink rate 30\/min -> mild_drowsy [conf down: PERCLOS near band edge]"
+  },
+  {
+    "window_id":5,
+    "start":50.0,
+    "end":60.0,
+    "label":4,
+    "stage_name":"microsleep_risk",
+    "confidence":0.903,
+    "reason":"2 sustained eye-closure(s) >=0.5s (max 4.3s) and 1 head nod-off(s) (pitch>=18 deg) with PERCLOS 0.52 -> microsleep risk"
+  },
+  {
+    "window_id":6,
+    "start":60.0,
+    "end":70.0,
+    "label":2,
+    "stage_name":"moderate_vigilance_decline",
+    "confidence":0.777,
+    "reason":"PERCLOS 0.23 in [0.15,0.25) (eyes open ~77% of frames); blink rate 18\/min -> moderate_vigilance_decline [conf down: PERCLOS near band edge]"
+  },
+  {
+    "window_id":7,
+    "start":70.0,
+    "end":80.0,
+    "label":1,
+    "stage_name":"mild_drowsy",
+    "confidence":0.793,
+    "reason":"PERCLOS 0.09 in [0.08,0.15) (eyes open ~91% of frames); blink rate 36\/min -> mild_drowsy [conf down: PERCLOS near band edge]"
+  },
+  {
+    "window_id":8,
+    "start":80.0,
+    "end":90.0,
+    "label":4,
+    "stage_name":"microsleep_risk",
+    "confidence":0.933,
+    "reason":"2 sustained eye-closure(s) >=0.5s (max 2.4s) with PERCLOS 0.41 -> microsleep risk"
+  },
+  {
+    "window_id":9,
+    "start":90.0,
+    "end":100.0,
+    "label":4,
+    "stage_name":"microsleep_risk",
+    "confidence":0.927,
+    "reason":"1 sustained eye-closure(s) >=0.5s (max 1.3s) with PERCLOS 0.07 -> microsleep risk"
+  },
+  {
+    "window_id":10,
+    "start":100.0,
+    "end":110.0,
+    "label":4,
+    "stage_name":"microsleep_risk",
+    "confidence":0.938,
+    "reason":"1 head nod-off(s) (pitch>=18 deg) with PERCLOS 0.25 -> microsleep risk"
+  },
+  {
+    "window_id":11,
+    "start":110.0,
+    "end":120.0,
+    "label":-1,
+    "stage_name":"unknown",
+    "confidence":0.525,
+    "reason":"face detected in only 52% of frames (<60% required: sunglasses \/ occlusion \/ out of frame); eyelids unreadable -> unknown"
+  },
+  {
+    "window_id":12,
+    "start":120.0,
+    "end":130.0,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.837,
+    "reason":"PERCLOS 0.03 in [0.00,0.08) (eyes open ~97% of frames); blink rate 12\/min -> alert"
+  },
+  {
+    "window_id":13,
+    "start":130.0,
+    "end":134.583,
+    "label":0,
+    "stage_name":"alert",
+    "confidence":0.942,
+    "reason":"PERCLOS 0.02 in [0.00,0.08) (eyes open ~98% of frames); blink rate 13\/min -> alert"
+  }
+]

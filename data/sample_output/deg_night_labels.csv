@@ -1,0 +1,15 @@
+window_id,start,end,label,stage_name,confidence,reason
+0,0.0,10.0,-1,unknown,0.434,mean landmark quality 0.43 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+1,10.0,20.0,-1,unknown,0.432,mean landmark quality 0.43 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+2,20.0,30.0,-1,unknown,0.575,face detected in only 57% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+3,30.0,40.0,-1,unknown,0.378,mean landmark quality 0.38 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+4,40.0,50.0,-1,unknown,0.583,face detected in only 58% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+5,50.0,60.0,-1,unknown,0.5,face detected in only 50% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+6,60.0,70.0,-1,unknown,0.386,mean landmark quality 0.39 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+7,70.0,80.0,-1,unknown,0.399,mean landmark quality 0.40 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+8,80.0,90.0,-1,unknown,0.372,mean landmark quality 0.37 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+9,90.0,100.0,-1,unknown,0.365,mean landmark quality 0.37 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
+10,100.0,110.0,-1,unknown,0.4,face detected in only 40% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+11,110.0,120.0,-1,unknown,0.458,face detected in only 46% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+12,120.0,130.0,-1,unknown,0.4,face detected in only 40% of frames (<60% required: sunglasses / occlusion / out of frame); eyelids unreadable -> unknown
+13,130.0,134.583,-1,unknown,0.405,mean landmark quality 0.40 (<0.50: night glare / vibration / poor light); landmarks unreliable -> unknown
